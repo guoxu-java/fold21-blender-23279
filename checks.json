@@ -1,0 +1,88 @@
+{
+  "version": "4.5.17 LTS",
+  "objects": 353,
+  "mesh_objects": 334,
+  "collections": 7,
+  "materials_in_use": 18,
+  "cameras": 4,
+  "modifiers": {
+    "BOOLEAN": 6,
+    "BEVEL": 249,
+    "WEIGHTED_NORMAL": 249,
+    "ARRAY": 16
+  },
+  "external_files": 0,
+  "door_test": [
+    {
+      "requested_deg": 0,
+      "actual_deg": 0.0,
+      "lamp_W": 0.0,
+      "grip_center_mm": [
+        113.0,
+        -235.0,
+        150.0
+      ]
+    },
+    {
+      "requested_deg": -94,
+      "actual_deg": -94.0,
+      "lamp_W": 0.55,
+      "grip_center_mm": [
+        -312.796,
+        -544.061,
+        150.0
+      ]
+    },
+    {
+      "requested_deg": -128,
+      "actual_deg": -105.0,
+      "lamp_W": 0.55,
+      "grip_center_mm": [
+        -378.899,
+        -524.448,
+        150.0
+      ]
+    },
+    {
+      "requested_deg": 18,
+      "actual_deg": -0.0,
+      "lamp_W": 0.0,
+      "grip_center_mm": [
+        113.0,
+        -235.0,
+        150.0
+      ]
+    },
+    {
+      "requested_deg": 0,
+      "actual_deg": 0.0,
+      "lamp_W": 0.0,
+      "grip_center_mm": [
+        113.0,
+        -235.0,
+        150.0
+      ]
+    }
+  ],
+  "side_and_top_through_slots": [
+    [
+      9,
+      32
+    ],
+    [
+      7,
+      32
+    ],
+    [
+      9,
+      32
+    ]
+  ],
+  "housing_faces_for_9_7_9_side_slots": [
+    13358,
+    12742,
+    13358
+  ],
+  "quarter_turn_key_displacement_mm": 168.291,
+  "verdict": "PASS"
+}
